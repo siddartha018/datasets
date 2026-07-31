@@ -14,6 +14,8 @@ from datasets.utils.info_utils import VerificationMode
 from datasets.utils.logging import ERROR, get_logger
 
 
+import utils.transport
+import utils.session
 logger = get_logger(__name__)
 
 
